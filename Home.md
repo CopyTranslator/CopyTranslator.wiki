@@ -105,7 +105,7 @@
 
 ## 致谢
 
-感谢[wxpython](https://wxpython.org/), [googletrans](https://github.com/ssut/py-googletrans), [pyperclip](https://github.com/asweigart/pyperclip), [Youdao](https://github.com/longcw/youdao) 的开发者，[码云](https://gitee.com/)，以及我亲爱的朋友们。
+感谢[wxpython](https://wxpython.org/), [googletrans](https://github.com/ssut/py-googletrans), [pyperclip](https://github.com/asweigart/pyperclip), [Youdao](https://github.com/longcw/youdao) 的开发者，设计师[Mārtiņš Zemlickis](http://mzemlickis.lv/)，[码云](https://gitee.com/)，以及我亲爱的朋友们。
 
 ## 开源协议
 
