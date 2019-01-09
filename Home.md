@@ -116,4 +116,4 @@
 
 ## 开源协议
 
-代码采用Mozilla Public License 2.0协议授权。请查阅[LICENSE](https://github.com/elliottzheng/CopyTranslator/blob/master/LICENSE) 文件，获取更多信息。
+代码采用GNU GENERAL PUBLIC LICENSE 2.0协议授权。请查阅[LICENSE](https://github.com/elliottzheng/CopyTranslator/blob/master/LICENSE) 文件，获取更多信息。
