@@ -1,7 +1,7 @@
 **如果您觉得软件对您有所帮助，不用follow，不用fork，点一下右上角的star就是对我最大的支持，欢迎介绍给朋友使用。本软件免费开源，如果您发现有人在网上售卖此软件，请帮忙举报下**
 
 ## 在线交流
-加入我们的[Gitter](https://gitter.im/CopyTranslator/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)聊天室。
+加入我们的[![](https://img.shields.io/gitter/room/elliottzheng/copytranslator.svg)](https://gitter.im/CopyTranslator/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)聊天室。
 ## 安装
 **暂时只提供windows版，但是从理论上，应该只需要简单的修改、打包就可以实现linux版本以及osx版，欢迎有兴趣，有需求的同学开个PR。**
 ### 订阅更新通知
