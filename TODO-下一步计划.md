@@ -11,6 +11,7 @@
 1. 界面更漂亮，1是因为使用的Electron+Vue有大量漂亮的可复用UI组件，2是设计师[Mārtiņš Zemlickis](http://mzemlickis.lv/)将为CopyTranslator重新设计界面，交互逻辑。
 2. 体积变大，现在估计压缩包的体积会是40~50M左右，因为装了一个chromium和python环境，想不大都不太可能吧。。。。。
 3. 代码更优雅，前后端分离真的是一个很棒的设计说实话。
+4. 跨平台，支持mac，windows，linux平台
 
 总而言之，敬请期待吧 
 
