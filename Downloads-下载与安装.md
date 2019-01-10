@@ -12,6 +12,7 @@
 1. 以下列方式下载最新的Windows版本 [![Download](https://api.bintray.com/packages/elliottzheng/CopyTranslator/CopyTranslator/images/download.svg) ](https://bintray.com/elliottzheng/CopyTranslator/CopyTranslator/_latestVersion)：
     - [Github Releases](https://github.com/elliottzheng/CopyTranslator/releases)。
     - [百度云](https://pan.baidu.com/s/1mySoacl-V6tGE2xCH79wyQ)
+    - [蓝奏云](https://www.lanzous.com/b389682)
     
     最新版本附上了MD5校验码，担心中毒的同学记得校验下MD5,附在[Github Releases](https://github.com/elliottzheng/CopyTranslator/releases)当中了。**如果下载后无法使用/报毒，请尝试换个途径下载，或者校验一下所下载文件的MD5。如依然无法使用，可以在Gitter中反馈 [![](https://img.shields.io/gitter/room/elliottzheng/copytranslator.svg)](https://gitter.im/CopyTranslator/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)**
 
