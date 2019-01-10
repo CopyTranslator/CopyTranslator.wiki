@@ -3,7 +3,7 @@
 ## 在线交流
 加入我们的[![](https://img.shields.io/gitter/room/elliottzheng/copytranslator.svg)](https://gitter.im/CopyTranslator/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)聊天室。
 ## 安装
-**当前只支持windows版，Phoenix 计划使用Electron重写CopyTranslator后，将会支持三个主流桌面平台。**
+**当前只支持windows版，Phoenix 计划使用Electron重写CopyTranslator后，将会支持mac,linux,windows三大主流桌面平台。**
 ### 订阅更新通知
 - 点击右上角的`watch`
 - CopyTranslator每次启动都会自动检查更新的。。。。
