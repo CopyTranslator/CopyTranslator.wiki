@@ -1,6 +1,6 @@
 **如果您觉得软件对您有所帮助，不用follow，不用fork，点一下右上角的star就是对我最大的支持，欢迎介绍给朋友使用。本软件免费开源，如果您发现有人在网上售卖此软件，请帮忙举报下**
 
-## 在线交流
+## 在线交流与反馈
 加入我们的[![](https://img.shields.io/gitter/room/elliottzheng/copytranslator.svg)](https://gitter.im/CopyTranslator/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)聊天室。
 ## 安装
 **当前只支持windows版，Phoenix 计划使用Electron重写CopyTranslator后，将会支持mac,linux,windows三大主流桌面平台。**
