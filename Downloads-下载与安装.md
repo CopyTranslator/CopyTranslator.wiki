@@ -10,7 +10,7 @@
 ### v0.0.7-Kylin-RC1 紧急修复，v0.0.7-Kylin-RC1之前的全部版本都已经失效，请立即更新
 ### 发行版
 1. 以下列方式下载最新的Windows版本 [![Download](https://api.bintray.com/packages/elliottzheng/CopyTranslator/CopyTranslator/images/download.svg) ](https://bintray.com/elliottzheng/CopyTranslator/CopyTranslator/_latestVersion)：
-    - [Github Releases](https://github.com/elliottzheng/CopyTranslator/releases)。
+    - [Github Releases](https://github.com/elliottzheng/CopyTranslator/releases)
     - [百度云](https://pan.baidu.com/s/1mySoacl-V6tGE2xCH79wyQ)
     - [蓝奏云](https://www.lanzous.com/b389682)
     
