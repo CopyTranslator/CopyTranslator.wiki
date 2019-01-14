@@ -25,6 +25,8 @@
 >加速不旨在学习语言本身的外文阅读及翻译。
 
 >Accelerating foreign language reading and translation that is not aiming to learn the language.
+
+*不是说学习外语不重要，只是在生活中，外语作为信息的载体，我们想要了解的常常是信息，而非载体本身。*
 ### 前言
 科研人员总少不了阅读大量文献，理解文献内容就成了科研生活常态，而我们平时复制PDF内容黏贴到网页翻译的时候可能会出现多余换行而导致翻译乱码，译文与中文阅读习惯不符的情况，翻译结果很差，需要手动删除换行，而`CopyTranslator`可以帮我们快速且完美地解决这个问题。
 
