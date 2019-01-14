@@ -21,6 +21,10 @@
 **本软件免费开源，如果您发现有人在网上售卖此软件，请帮忙举报下**
 
 ## 简介
+### 宣言
+>加速不旨在学习语言本身的外文阅读及翻译。
+
+>Accelerating foreign language reading and translation that is not aiming to learn the language.
 ### 前言
 科研人员总少不了阅读大量文献，理解文献内容就成了科研生活常态，而我们平时复制PDF内容黏贴到网页翻译的时候可能会出现多余换行而导致翻译乱码，译文与中文阅读习惯不符的情况，翻译结果很差，需要手动删除换行，而`CopyTranslator`可以帮我们快速且完美地解决这个问题。
 
