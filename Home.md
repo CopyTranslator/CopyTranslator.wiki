@@ -11,7 +11,7 @@
 
 **复制即翻译的外文辅助阅读翻译解决方案**
 
-**请尽快更新到[![Download](https://api.bintray.com/packages/elliottzheng/CopyTranslator/CopyTranslator/images/download.svg) ](https://bintray.com/elliottzheng/CopyTranslator/CopyTranslator/_latestVersion)
+**请尽快更新到[![](https://img.shields.io/github/release/elliottzheng/copytranslator.svg)](https://github.com/elliottzheng/CopyTranslator/releases)
 ，这是你没有体验过的全新版本，也是当前唯一可用版本（之前版本都凉了），只需3分钟，你就会跟我一样，爱上这个软件。**
 
 **如果您觉得软件对您有所帮助，不用follow，不用fork，点一下右上角的star并推荐给周围的朋友就是对我最大的支持。**
