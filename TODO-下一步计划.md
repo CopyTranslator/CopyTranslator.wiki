@@ -11,7 +11,7 @@
 
 总而言之，敬请期待吧 
 
-Phoenix项目现在在这里开发[https://github.com/elliottzheng/CopyTranslator-Phoenix](https://github.com/elliottzheng/CopyTranslator-Phoenix)，完成后会合并到本仓库。
+Phoenix项目现在在这里开发[https://github.com/elliottzheng/CopyTranslator/tree/phoenix](https://github.com/elliottzheng/CopyTranslator/tree/phoenix)，完成后会替换主分支。
 
 
 ## v0.0.8 驺吾 
