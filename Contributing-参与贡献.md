@@ -2,10 +2,10 @@
 Here are several ways you can contribute to the development of `CopyTranslator`:
 1. Share
 
-    Star, and share it with your friends and social networks are a great support to CopyTranslator.
+    Star, and share it with your friends and social networks is great support to CopyTranslator.
 2. Donation
 
-    CopyTranslator is an open source project licensed by GPL V2 protocol and is completely free to use. But its maintenance also needs a lot of energy, you can help the development of the project through donation.
+    CopyTranslator is an open source project licensed by GPL V2 protocol and is completely free to use. But its maintenance also needs a lot of energy, you can support the development of the project through donation.
     >Support me on [Afdian](https://afdian.net/@elliottzheng/plan).
 
 3. Locale File Maintainer
@@ -14,7 +14,7 @@ Here are several ways you can contribute to the development of `CopyTranslator`:
 
 4. Advice
 
-    If you have any brillant idea, welcome to share with me by create a issue. Check [here](https://github.com/elliottzheng/CopyTranslator/issues). **However, before you create an issue, please make sure your idea hasn't been proposed by others yet.**
+    If you have any brillant idea, welcome to share with me by creating an issue. Check [here](https://github.com/elliottzheng/CopyTranslator/issues). **However, before you create an issue, please make sure your idea hasn't been proposed by others yet.**
 
 5. Test
 
