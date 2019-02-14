@@ -22,7 +22,7 @@ If you want to add a new locale, follow the instructions below.
 Welcome to join the `gitter` chat room at [here](https://gitter.im/CopyTranslator/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link), so you can get notified before new version release. You can create a pull request at any time as **the out of date locale file won't cause any error**, the program will go back to English for the missing words.
 
 ### For normal users
-As I can't maintain all the locales myself, so the latest locales(except `en` and `zh-cn`) may not be released with the new version of `CopyTranslator`. For now, You can download the latest `{{locale}}.json` file from `dist_locales`, and place it under `{{userDir}}/copytranslator/locales`，`CopyTranslator` will detect them on startup, then you can choose them on settings panel.
+As I can't maintain all the locales myself, so the latest locales(except `en` and `zh-cn`) may not be released with the new version of `CopyTranslator`. For now, you can download the latest `{{locale}}.json` file from `dist_locales`, and place it under `{{userDir}}/copytranslator/locales`，`CopyTranslator` will detect them on startup, then you can choose them on settings panel.
 
 ## Components
 ### BrowserWindow Control System
