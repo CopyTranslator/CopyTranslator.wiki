@@ -28,7 +28,7 @@ Here are several ways you can contribute to the development of `CopyTranslator`:
 
 ## Build from source
 ```bash
-git clone https://github.com/elliottzheng/CopyTranslator.git
+git clone https://github.com/copytranslator/CopyTranslator.git
 cd CopyTranslator
 npm install 
 npm run electron:build 
