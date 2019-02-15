@@ -2,16 +2,16 @@
 
 [英语/English](README.md)
 
-[![](https://img.shields.io/github/stars/elliottzheng/copytranslator.svg)](https://github.com/elliottzheng/CopyTranslator/stargazers)
-[![](https://img.shields.io/github/release/elliottzheng/copytranslator.svg)](https://github.com/elliottzheng/CopyTranslator/releases)
-[![](https://img.shields.io/gitter/room/elliottzheng/copytranslator.svg)](https://gitter.im/CopyTranslator/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
-[![](https://img.shields.io/github/downloads/elliottzheng/copytranslator/total.svg)](https://github.com/elliottzheng/CopyTranslator/wiki/Downloads-%E4%B8%8B%E8%BD%BD%E4%B8%8E%E5%AE%89%E8%A3%85)
-[![](https://img.shields.io/badge/Project%20Phoenix%20-ongoing-orange.svg)](https://github.com/elliottzheng/CopyTranslator/tree/phoenix)
-[![](https://img.shields.io/github/license/elliottzheng/copytranslator.svg)](./LICENSE)
+[![](https://img.shields.io/github/stars/copytranslator/copytranslator.svg)](https://github.com/copytranslator/copytranslator/stargazers)
+[![](https://img.shields.io/github/release/copytranslator/copytranslator.svg)](https://github.com/copytranslator/copytranslator/releases)
+[![](https://img.shields.io/gitter/room/copytranslator/copytranslator.svg)](https://gitter.im/CopyTranslator/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
+[![](https://img.shields.io/github/downloads/copytranslator/copytranslator/total.svg)](https://github.com/copytranslator/copytranslator/wiki/Downloads-%E4%B8%8B%E8%BD%BD%E4%B8%8E%E5%AE%89%E8%A3%85)
+[![](https://img.shields.io/badge/Project%20Phoenix%20-ongoing-orange.svg)](https://github.com/copytranslator/copytranslator/tree/phoenix)
+[![](https://img.shields.io/github/license/copytranslator/copytranslator.svg)](./LICENSE)
 
 **复制即翻译的外文辅助阅读翻译解决方案**
 
-**请尽快更新到[![](https://img.shields.io/github/release/elliottzheng/copytranslator.svg)](https://github.com/elliottzheng/CopyTranslator/releases)
+**请尽快更新到[![](https://img.shields.io/github/release/copytranslator/copytranslator.svg)](https://github.com/copytranslator/copytranslator/releases)
 ，这是你没有体验过的全新版本，也是当前唯一可用版本（之前版本都凉了），只需3分钟，你就会跟我一样，爱上这个软件。**
 
 **如果您觉得软件对您有所帮助，不用follow，不用fork，点一下右上角的star并推荐给周围的朋友就是对我最大的支持。**
@@ -31,7 +31,7 @@
 科研人员总少不了阅读大量文献，理解文献内容就成了科研生活常态，而我们平时复制PDF内容黏贴到网页翻译的时候可能会出现多余换行而导致翻译乱码，译文与中文阅读习惯不符的情况，翻译结果很差，需要手动删除换行，而`CopyTranslator`可以帮我们快速且完美地解决这个问题。
 
 只需打开`CopyTranslator`，直接复制PDF文本，`CopyTranslator`监听到剪贴板变化，会将剪贴板内容进行处理（如去除多余换行等），并显示翻译结果，翻译效果相比于直接复制黏贴到网页版翻译有了巨大的改善，同时翻译所需时间也大大减少，借助于强大的Google翻译API，翻译质量有保证。另外还有丰富的选项可以设置，如自动复制翻译结果到剪贴板，[增量复制](#增量复制)，[智能互译](#智能互译)等等，有效提高人们阅读及翻译外文文献的效率。
-`CopyTranslator`经过多次迭代，功能越来越丰富，越来越人性化，**建议阅读完整使用指南[wiki](https://github.com/elliottzheng/CopyTranslator/wiki)，最大限度发挥其功能。**
+`CopyTranslator`经过多次迭代，功能越来越丰富，越来越人性化，**建议阅读完整使用指南[wiki](https://github.com/copytranslator/copytranslator/wiki)，最大限度发挥其功能。**
 
 ### 核心用法
 **打开网页/PDF，选中要翻译的段落文字，按Ctrl+C/右键复制文本，CopyTranslator监听到剪贴板变化，会将剪贴板内容进行处理（如去除多余换行等），翻译，并显示**。只要这边鼠标一复制，不用粘贴，`CopyTranslator`立刻给出翻译结果，有效提高工作效率。
@@ -94,16 +94,16 @@
 - 占用内存小，运行时常驻内存只有十几兆。
 - `CopyTranslator`还将继续加入更多新特性，敬请期待。
 
-请查阅[使用指南](https://github.com/elliottzheng/CopyTranslator/wiki/Usage-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)了解更多
+请查阅[使用指南](https://github.com/copytranslator/copytranslator/wiki/Usage-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)了解更多
 
 
 
 
 ## 使用指南以及下载和安装方式
 
-**请查看本项目[WIKI](https://github.com/elliottzheng/CopyTranslator/wiki)**。
+**请查看本项目[WIKI](https://github.com/copytranslator/copytranslator/wiki)**。
 
-**`CopyTranslator`经过多次迭代，功能越来越丰富，越来越人性化，请一定阅读完整[使用指南](https://github.com/elliottzheng/CopyTranslator/wiki/Usage-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)，才能最大限度发挥其功能**。
+**`CopyTranslator`经过多次迭代，功能越来越丰富，越来越人性化，请一定阅读完整[使用指南](https://github.com/copytranslator/copytranslator/wiki/Usage-%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)，才能最大限度发挥其功能**。
 
 
 ## 转载声明
@@ -111,7 +111,7 @@
 
 ## 相关链接
 - [软件官网](https://hypercube.top/copytranslator/)
-- [Github项目主页](https://github.com/elliottzheng/CopyTranslator)
+- [Github项目主页](https://github.com/copytranslator/copytranslator)
 - [码云项目主页](https://gitee.com/ylzheng/CopyTranslator)
 - [相关博客](https://www.cnblogs.com/elliottzheng/p/9060159.html)
 - [官方邮箱](mailto:copytranslator@hypercube.top)
@@ -122,4 +122,4 @@
 
 ## 开源协议
 
-代码采用GNU GENERAL PUBLIC LICENSE 2.0协议授权。请查阅[LICENSE](https://github.com/elliottzheng/CopyTranslator/blob/master/LICENSE) 文件，获取更多信息。
+代码采用GNU GENERAL PUBLIC LICENSE 2.0协议授权。请查阅[LICENSE](https://github.com/copytranslator/copytranslator/blob/master/LICENSE) 文件，获取更多信息。
