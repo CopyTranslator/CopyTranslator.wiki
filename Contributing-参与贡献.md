@@ -33,7 +33,7 @@ cd CopyTranslator
 npm install 
 npm run electron:build 
 ```
-Note: For platform other than windows, before `npm install`, you should modify the `ioHook` configuration in `package.json` file according to [here](https://www.npmjs.com/package/@akostiv/iohook#electron-users-optional), so that `npm install` will download the prebuilt ioHook module.
+
 
 ## Locale settings
 Using my own l10n module, for memory saving purpose. 
