@@ -18,7 +18,7 @@ For example
 "listenClipboard": "CommandOrControl+J"
 }
 ```
-which bind switching listen to clipboard action to `CommandOrControl+J`.
+It binds switching listen to clipboard action to accelerator `CommandOrControl+J`.
 
 Here is the list of all available actions for now.
 ```
