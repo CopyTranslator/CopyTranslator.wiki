@@ -7,7 +7,11 @@ You can custom the style of the focus mode and the contrast mode through modifyi
 
 # Global Shortcuts
 For most of the actions, you can bind a global shortcut through modifying the `{{userDir}}/copytranslator/shortcut.json`.
+
+**Note: when the accelerator is already taken by other applications, the binding will fail.**
+
 Each entry as the form of `action:accelerator`.
+
 For example
 ```json
 {
@@ -37,4 +41,5 @@ helpAndUpdate
 exit
 ```
 For all the accelerators available, check [Electron Accelerator](https://electronjs.org/docs/api/accelerator).
+
 
