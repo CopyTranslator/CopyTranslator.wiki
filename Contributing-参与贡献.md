@@ -19,6 +19,11 @@ Here are several ways you can contribute to the development of `CopyTranslator`:
 5. Test
 
     Welcome to join the `gitter` chat room at [here](https://gitter.im/CopyTranslator/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link). You will be notified before new version offically released. Report any bug directly in the chat room.
+
+6. Build
+
+    As mac is not available for me, if you are a front-end developer who is familiar with nodejs, you can help to build the latest `CopyTranslator` for mac.
+
 ## Project structure
 - src
     - core: anything about translation and string process
