@@ -11,13 +11,13 @@
 
 总而言之，敬请期待吧 
 
-Phoenix项目现在在这里开发[https://github.com/elliottzheng/CopyTranslator/tree/phoenix](https://github.com/elliottzheng/CopyTranslator/tree/phoenix)，完成后会替换主分支。
+Phoenix项目现在在这里开发[https://github.com/elliottzheng/CopyTranslator/tree/phoenix](https://github.com/copytranslator/CopyTranslator/tree/phoenix)，完成后会替换主分支。
 
 
 ## v0.0.8 驺吾 
 v0.0.8 神奇生物版本代号--[驺吾/Zouwu](https://baike.baidu.com/item/%E9%A9%BA%E5%90%BE)
 
-计划详情见[Project v0.0.8 Zouwu](https://github.com/elliottzheng/CopyTranslator/projects/1)
+计划详情见[Project v0.0.8 Zouwu](https://github.com/copytranslator/CopyTranslator/projects/1)
 
 明年见。
 
