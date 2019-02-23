@@ -20,9 +20,9 @@ Here are several ways you can contribute to the development of `CopyTranslator`:
 
     Welcome to join the `gitter` chat room at [here](https://gitter.im/CopyTranslator/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link). You will be notified before new version offically released. Report any bug directly in the chat room.
 
-6. Build
+6. Maintainer
 
-    As mac is not available for me, if you are a front-end developer who is familiar with nodejs, you can help to build the latest `CopyTranslator` for mac.
+    I mainly develop in Windows and I'm not quite familiar with electron in ubuntu and mac. I find it difficult to maintain all the platform myself, as there are some differences between platforms. If you are a developer who is familiar with npm, node, and electron in mac or Ubuntu, you can help to maintain the latest CopyTranslator in these platforms. Just contact me by email:[copytranslator@hypercube.top](mailto:copytranslator@hypercube.top).
 
 ## Project structure
 - src
