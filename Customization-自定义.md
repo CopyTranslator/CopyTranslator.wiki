@@ -4,6 +4,26 @@ As I can't maintain all the locale files by myself, so the latest locales(except
 # Stylization
 
 You can custom the style of the focus mode and the contrast mode through modifying the `{{userDir}}/copytranslator/styles.css` file. Follow the comments in the file, you can change part of the appearance of the CopyTranslator.
+Here is the example.
+```
+.focusText {
+    /*modify the style of the focus result textarea*/
+    font-family: Monaco; 
+}
+
+.contrastText {
+    /*modify the style of the contrast src and result textarea*/
+
+}
+
+.contrast {
+    /*modify the style of the contrast mode panel*/
+}
+
+.statusBar {
+
+}
+```
 
 # Global Shortcuts
 For most of the actions, you can bind a global shortcut through modifying the `{{userDir}}/copytranslator/shortcut.json`.
@@ -22,6 +42,46 @@ For example
 It binds the action of switching listen to clipboard to accelerator `CommandOrControl+J`.
 and binds the action of changing the translator to Google to accelerator `CommandOrControl+T`.
 
+Here is the list of all available actions for now.
+For all the available actions check [Actions](#actions)
+For all the accelerators available, check [Electron Accelerator](https://electronjs.org/docs/api/accelerator).
+# Menu
+Of course! YOU ARE ABLE TO CUSTOM THE CONTEXT MENU OF THE COPYTRANSLATOR.
+Just change the value of `contrastMenu`, `focusMenu`, `trayMenu` in the `{{userDir}}/copytranslator/copytranslator.json`;
+you can use almost all the [actions](#actions) as the menu Item. Here is an example.
+```
+    "contrastMenu": [
+        "copySource",
+        "copyResult",
+        "clear",
+        "retryTranslate",
+        "focusMode",
+        "settings",
+        "exit"
+    ],
+    "focusMenu": [
+        "copySource",
+        "copyResult",
+        "clear",
+        "retryTranslate",
+        "contrastMode",
+        "settings",
+        "exit"
+    ],
+    "trayMenu": [
+        "translatorType",
+        "copySource",
+        "copyResult",
+        "clear",
+        "retryTranslate",
+        "contrastMode",
+        "focusMode",
+        "settings",
+        "helpAndUpdate",
+        "exit"
+    ],
+```
+# Actions
 Here is the list of all available actions for now.
 ```
 //down below are status switching action
@@ -51,6 +111,3 @@ helpAndUpdate
 exit
 retryTranslate
 ```
-For all the accelerators available, check [Electron Accelerator](https://electronjs.org/docs/api/accelerator).
-
-
