@@ -24,7 +24,7 @@ and binds the action of changing the translator to Google to accelerator `Comman
 
 Here is the list of all available actions for now.
 ```
-//以下为快速状态切换
+//down below are status switching action
 autoCopy
 autoPaste
 autoPurify
@@ -35,9 +35,9 @@ autoHide
 autoShow
 stayTop
 listenClipboard
-translatorType|{{0|1|2}} //切换翻译器，0表示Google,1表示Youdao,2表示Baidu
-hideDirect|{{0|1|2|3|4}} //设置双击隐藏的方向  Up,Right,Left,None,Minify
-//以下为做一件事
+translatorType|{{0|1|2}} //change translator，0 means Google,1 means Youdao,2 means Baidu
+hideDirect|{{0|1|2|3|4}} //set the hide direction when double click on status bar. 0-4 means Up,Right,Left,None,Minify.
+//down below are actions that do a specific thing.
 copySource
 copyResult
 clear
