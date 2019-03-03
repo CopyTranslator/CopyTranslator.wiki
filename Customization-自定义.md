@@ -15,30 +15,38 @@ Each entry as the form of `action:accelerator`.
 For example
 ```json
 {
-"listenClipboard": "CommandOrControl+J"
+"listenClipboard": "CommandOrControl+J",
+"translatorType|0":"CommandOrControl+T"
 }
 ```
 It binds the action of switching listen to clipboard to accelerator `CommandOrControl+J`.
+and binds the action of changing the translator to Google to accelerator `CommandOrControl+T`.
 
 Here is the list of all available actions for now.
 ```
-copySource
-copyResult
-clear
+//以下为快速状态切换
 autoCopy
 autoPaste
 autoPurify
+tapCopy
 detectLanguage
 incrementalCopy
 autoHide
 autoShow
 stayTop
 listenClipboard
+translatorType|{{0|1|2}} //切换翻译器，0表示Google,1表示Youdao,2表示Baidu
+hideDirect|{{0|1|2|3|4}} //设置双击隐藏的方向  Up,Right,Left,None,Minify
+//以下为做一件事
+copySource
+copyResult
+clear
 focusMode
 contrastMode
 settings
 helpAndUpdate
 exit
+retryTranslate
 ```
 For all the accelerators available, check [Electron Accelerator](https://electronjs.org/docs/api/accelerator).
 
