@@ -32,10 +32,12 @@ Here are several ways you can contribute to the development of `CopyTranslator`:
     - components: vue components
 
 ## Build from source
+You need to install `node-gyp` and `windows-build-tools`(for windows users) globally first.
 ```bash
 git clone https://github.com/copytranslator/CopyTranslator.git
 cd CopyTranslator
 npm install 
+npm run rebuild
 npm run electron:build 
 ```
 
