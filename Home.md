@@ -6,7 +6,7 @@
 [![](https://img.shields.io/github/release/copytranslator/copytranslator.svg)](https://github.com/copytranslator/copytranslator/releases)
 [![](https://img.shields.io/gitter/room/copytranslator/copytranslator.svg)](https://gitter.im/CopyTranslator/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
 [![](https://img.shields.io/github/downloads/copytranslator/copytranslator/total.svg)](https://github.com/copytranslator/copytranslator/wiki/Downloads-%E4%B8%8B%E8%BD%BD%E4%B8%8E%E5%AE%89%E8%A3%85)
-[![](https://img.shields.io/badge/Project%20Phoenix%20-ongoing-orange.svg)](https://github.com/copytranslator/copytranslator/tree/phoenix)
+[![](https://img.shields.io/badge/Project%20Phoenix%20-finished-orange.svg)](https://github.com/copytranslator/copytranslator/tree/phoenix)
 [![](https://img.shields.io/github/license/copytranslator/copytranslator.svg)](./LICENSE)
 
 **复制即翻译的外文辅助阅读翻译解决方案**
@@ -21,12 +21,6 @@
 **本软件免费开源，如果您发现有人在网上售卖此软件，请帮忙举报下**
 
 ## 简介
-### 宣言
->加速不旨在学习语言本身的外文阅读及翻译。
-
->Accelerating foreign language reading and translation that is not aiming to learn the language.
-
-*不是说学习外语不重要，只是在生活中，外语作为信息的载体，我们想要了解的常常是信息，而非载体本身。*
 ### 前言
 科研人员总少不了阅读大量文献，理解文献内容就成了科研生活常态，而我们平时复制PDF内容黏贴到网页翻译的时候可能会出现多余换行而导致翻译乱码，译文与中文阅读习惯不符的情况，翻译结果很差，需要手动删除换行，而`CopyTranslator`可以帮我们快速且完美地解决这个问题。
 
